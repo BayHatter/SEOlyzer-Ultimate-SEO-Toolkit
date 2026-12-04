@@ -95,7 +95,7 @@ SEOlyzer is being prepared for multiple browser platforms.
 | Browser | Availability |
 |---|---|
 | Google Chrome 
-| Mozilla Firefox 
+| Mozilla Firefox [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/seolyzer-ultimate-seo-toolkit/)
 | Microsoft Edge 
 
 Official store links will be added when the extensions are published.
